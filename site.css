@@ -32,7 +32,7 @@ h1, h2, h3 { line-height: 1.2; letter-spacing: -.015em; }
 /* Topo */
 .topo { position: sticky; top: 0; z-index: 10; background: rgba(255, 255, 255, .92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--borda); }
 .topo-in { height: 64px; display: flex; align-items: center; gap: 24px; }
-.marca { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 17px; color: var(--texto); }
+.marca { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 17px; color: var(--texto); white-space: nowrap; }
 .marca:hover { text-decoration: none; }
 .marca img { border-radius: 8px; }
 .menu { display: flex; gap: 22px; margin-left: auto; }
@@ -40,6 +40,8 @@ h1, h2, h3 { line-height: 1.2; letter-spacing: -.015em; }
 .menu a:hover { color: var(--texto); text-decoration: none; }
 .topo-in > .btn:last-child { margin-left: auto; }
 .menu + .btn { margin-left: 0 !important; }
+.topo-acoes { display: flex; align-items: center; gap: 10px; margin-left: auto; }
+.menu + .topo-acoes { margin-left: 0; }
 
 /* Hero */
 .hero { background: linear-gradient(180deg, var(--azul-claro), #fff 85%); padding: 64px 0 40px; overflow: hidden; }
@@ -107,6 +109,27 @@ details p { margin-top: 10px; color: var(--texto2); }
 .final { background: linear-gradient(180deg, #fff, var(--azul-claro)); }
 .final .sub { margin-bottom: 26px; }
 
+/* Já comprei */
+.ajuda-hero { padding: 56px 0 8px; text-align: center; }
+.ajuda-hero h1 { font-size: 38px; font-weight: 800; }
+.ajuda-hero .sub { margin-bottom: 0; }
+.ajuda { display: flex; flex-direction: column; gap: 18px; }
+.cartao { border: 1px solid var(--borda); border-radius: var(--raio); background: var(--bg); box-shadow: var(--sombra); padding: 28px; }
+.cartao h2 { font-size: 22px !important; display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+.cartao h2 .n { flex: none; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; background: var(--azul-claro); color: var(--azul); font-size: 16px; font-weight: 800; }
+.cartao p, .cartao li { color: var(--texto2); }
+.cartao ol { padding-left: 20px; display: grid; gap: 8px; }
+.cartao ol b { color: var(--texto); }
+.ativar-grade { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 28px; align-items: start; }
+.ativar-grade img { border-radius: 12px; border: 1px solid var(--borda); box-shadow: var(--sombra-g); }
+.mock-chave { margin-top: 18px; padding: 16px; border: 1px dashed #C7D2FE; border-radius: 12px; background: var(--azul-claro); }
+.mock-chave small { display: block; font-weight: 700; color: var(--texto); margin-bottom: 8px; }
+.mock-linha { display: flex; gap: 8px; }
+.mock-input { font-size: 14px; flex: 1; min-width: 0; height: 42px; display: flex; align-items: center; padding: 0 12px; border: 1px solid var(--borda); border-radius: 10px; background: #fff; font-family: ui-monospace, Consolas, monospace; color: var(--texto); letter-spacing: .04em; overflow: hidden; white-space: nowrap; }
+.mock-linha .btn { pointer-events: none; }
+.dica { margin-top: 14px; padding: 12px 14px; border-radius: 10px; background: var(--bg2); font-size: 14px; color: var(--texto2); }
+.acoes-cartao { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 18px; }
+
 /* Texto (privacidade) */
 .texto h1 { font-size: 34px; font-weight: 800; margin-bottom: 6px; }
 .texto h2 { font-size: 20px; margin: 30px 0 8px; }
@@ -130,12 +153,31 @@ details p { margin-top: 10px; color: var(--texto2); }
   .preco strong { font-size: 32px; }
 }
 
+/* Celular bem estreito: o nome sai e fica só o ícone no topo da página de venda */
+@media (max-width: 400px) {
+  .topo-in:has(.topo-acoes) .marca { font-size: 0; gap: 0; }
+}
+
 /* Celular */
 @media (max-width: 720px) {
   body { font-size: 15px; }
   .caixa { padding: 0 16px; }
   .topo-in { height: 58px; gap: 12px; }
   .menu { display: none; }
+  .menu + .topo-acoes { margin-left: auto; }
+  .topo-acoes { gap: 8px; }
+  .topo-in { gap: 8px; }
+  .topo-in .btn.pequeno { padding: 0 11px; font-size: 13px; }
+  .marca { font-size: 15.5px; gap: 8px; }
+  .marca img { width: 28px; height: 28px; }
+  .ajuda-hero { padding: 36px 0 4px; }
+  .ajuda-hero h1 { font-size: 28px; }
+  .cartao { padding: 20px 16px; }
+  .cartao h2 { font-size: 18px !important; }
+  .ativar-grade { grid-template-columns: 1fr; }
+  .ativar-grade img { max-width: 300px; margin: 0 auto; }
+  .mock-linha { flex-direction: column; }
+  .acoes-cartao .btn { width: 100%; }
   .topo-in > .btn:last-child { margin-left: auto !important; }
   .hero { padding: 36px 0 28px; }
   .hero h1 { font-size: 30px; }

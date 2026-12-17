@@ -55,6 +55,13 @@
   if (c && contatoOk) { c.href = `mailto:${S.contato}`; c.hidden = false; }
   const ct = $('#contato-txt');
   if (ct && contatoOk) ct.innerHTML = `Escreva para <a href="mailto:${esc(S.contato)}">${esc(S.contato)}</a>.`;
+  const aj = $('#ajuda-contato');
+  if (aj && contatoOk) aj.innerHTML = `Ainda não chegou depois de 1 hora? Escreva para <a href="mailto:${esc(S.contato)}">${esc(S.contato)}</a> com o e-mail usado na compra.`;
+  const ac = $('#area-cliente');
+  if (ac && linkOk(S.areaCliente)) {
+    ac.innerHTML = `<a class="btn primario" href="${esc(S.areaCliente)}" target="_blank" rel="noopener">Abrir minha área na Kiwify</a>`;
+  }
+
   const at = $('#atualizada');
   if (at) at.textContent = S.privacidadeAtualizadaEm || '';
   const ano = $('#ano');

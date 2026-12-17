@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Já comprei · Shopping Radar</title>
+  <meta name="description" content="Como ativar a versão Pro do Shopping Radar, encontrar a sua chave e gerenciar a assinatura.">
+  <link rel="icon" href="img/favicon.png">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="caixa topo-in">
+      <a class="marca" href="index.html"><img src="img/icone.png" alt="" width="32" height="32">Shopping Radar</a>
+      <a class="btn pequeno" href="index.html">← Voltar ao site</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="ajuda-hero">
+      <div class="caixa">
+        <h1>Já comprei. E agora?</h1>
+        <p class="sub">Não tem login nem senha: o Pro é liberado com a chave que chega no seu e-mail.</p>
+      </div>
+    </section>
+
+    <section class="secao" style="padding-top: 36px">
+      <div class="caixa estreita ajuda">
+
+        <!-- 1. Ativar -->
+        <div class="cartao">
+          <h2><span class="n">1</span>Ative o Pro na extensão</h2>
+          <div class="ativar-grade">
+            <div>
+              <ol>
+                <li>Clique no ícone do <b>Shopping Radar</b> na barra do navegador. Se não aparecer, clique no ícone de quebra-cabeça e fixe a extensão.</li>
+                <li>Clique em <b>Desbloquear versão Pro</b>.</li>
+                <li>Cole a chave no campo <b>"Já comprou? Ative a sua licença"</b> e clique em <b>Ativar licença</b>.</li>
+              </ol>
+              <div class="mock-chave" aria-hidden="true">
+                <small>Já comprou? Ative a sua licença</small>
+                <div class="mock-linha">
+                  <span class="mock-input">SR-XXXX-XXXX-XXXX</span>
+                  <span class="btn primario">Ativar licença</span>
+                </div>
+              </div>
+              <p class="dica">Libera na hora, sem reinstalar. Seus produtos e custos continuam lá.</p>
+            </div>
+            <img src="img/popup.png" alt="Janela da extensão com o botão Desbloquear versão Pro" width="360" height="600" loading="lazy">
+          </div>
+        </div>
+
+        <!-- 2. Chave -->
+        <div class="cartao">
+          <h2><span class="n">2</span>Não encontrei a minha chave</h2>
+          <ol>
+            <li>Procure por <b>"Shopping Radar"</b> ou <b>"Kiwify"</b> na sua caixa de e-mail.</li>
+            <li>Confira o <b>spam</b> e as abas <b>Promoções</b> e <b>Atualizações</b>.</li>
+            <li>A chave vai para o <b>e-mail usado na compra</b>, que pode ser diferente do seu e-mail de sempre.</li>
+            <li>Pagou com boleto? A chave chega quando o boleto compensa, em até 3 dias úteis. No Pix e no cartão, chega em minutos.</li>
+          </ol>
+          <p class="dica" id="ajuda-contato">Ainda não chegou depois de 1 hora? Responda o e-mail de confirmação da compra enviado pela Kiwify.</p>
+        </div>
+
+        <!-- 3. Assinatura -->
+        <div class="cartao">
+          <h2><span class="n">3</span>Gerenciar ou cancelar a assinatura</h2>
+          <p>Pagamentos, notas e cancelamento ficam na Kiwify, onde você comprou. O Pro continua até o fim do período já pago. Depois a extensão volta ao plano Grátis, sem apagar os seus produtos.</p>
+          <div class="acoes-cartao" id="area-cliente">
+            <p class="dica" style="margin:0">Use o link <b>"Acessar minha compra"</b> ou <b>"Gerenciar assinatura"</b> no e-mail de confirmação da Kiwify.</p>
+          </div>
+        </div>
+
+        <!-- 4. Outro computador -->
+        <div class="cartao">
+          <h2><span class="n">4</span>Trocou de computador ou de navegador?</h2>
+          <p>Instale o Shopping Radar no novo navegador e ative com a <b>mesma chave</b>. Os produtos e custos ficam salvos em cada navegador: para levar a sua lista, use "Colar da planilha" em Meus custos.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="caixa rodape-in">
+      <span>© <span id="ano"></span> Shopping Radar</span>
+      <nav><a href="index.html">Início</a><a href="privacidade.html">Privacidade</a><a id="contato" hidden>Contato</a></nav>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="site.js"></script>
+</body>
+</html>

@@ -9,6 +9,10 @@ window.SITE = {
   // Link da extensão na Chrome Web Store (depois de publicada).
   webStore: '',
 
+  // Link da área do cliente da Kiwify (onde o cliente vê as compras e cancela a assinatura).
+  // Vazio = a página "Já comprei" explica para usar o link do e-mail da Kiwify.
+  areaCliente: '',
+
   // E-mail de suporte (aparece no rodapé e na política de privacidade).
   contato: '',
 
