@@ -27,16 +27,17 @@
         <li><b>Ofertas dos marketplaces:</b> título, preço, vendedor, quantidade vendida, avaliações e link de anúncios <b>públicos</b> das páginas que você abre ou pesquisa pela extensão.</li>
         <li><b>Seus custos e configurações:</b> produtos, custos, taxas, impostos e margens que você digita.</li>
         <li><b>Histórico de preços:</b> o menor preço e o preço médio de cada busca, por dia.</li>
-        <li><b>Licença:</b> a chave de licença que você cola e um identificador aleatório desta instalação.</li>
+        <li><b>Licença:</b> o e-mail que você usou na compra (digitado na ativação) e um código aleatório deste navegador.</li>
       </ul>
 
       <h2>Onde os dados ficam</h2>
       <p>Tudo fica salvo <b>somente no seu navegador</b> (armazenamento local da extensão). A extensão não envia ofertas, custos, preços nem histórico para nenhum servidor.</p>
-      <p>A única informação enviada para fora é a <b>chave de licença</b>, junto com o identificador aleatório da instalação e a versão da extensão, para o servidor de licenças do Shopping Radar. Ela é enviada na ativação e numa nova verificação a cada 24 horas, só para confirmar se a assinatura está ativa.</p>
+      <p>A única informação enviada para fora é o <b>e-mail da compra</b>, junto com o código aleatório do navegador, para o servidor de licenças do Shopping Radar (hospedado no Supabase). Ela é enviada na ativação e numa nova verificação a cada 24 horas, só para confirmar se a assinatura está ativa e respeitar o limite de 2 computadores por compra.</p>
+      <p>No servidor de licenças ficam: o e-mail e o nome da compra (recebidos da Kiwify quando o pagamento é aprovado), o plano, a validade, os códigos dos navegadores ativados e a data do último uso. Para evitar abuso, o endereço IP é guardado só em forma embaralhada (hash), por no máximo 1 dia, para limitar tentativas seguidas.</p>
 
       <h2>O que a extensão não faz</h2>
       <ul>
-        <li>Não coleta nome, e-mail, senha, dados de pagamento ou histórico de navegação.</li>
+        <li>Não coleta senha, dados de pagamento ou histórico de navegação. O e-mail só é usado para conferir a licença.</li>
         <li>Não vende nem compartilha dados com terceiros.</li>
         <li>Não usa os dados para publicidade nem para avaliar crédito.</li>
         <li>Não executa código baixado da internet.</li>

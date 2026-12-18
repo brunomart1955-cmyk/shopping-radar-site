@@ -22,20 +22,20 @@ window.SITE = {
   planos: [
     {
       id: 'mensal', titulo: 'Mensal', preco: 19, sufixo: '/mês',
-      descricao: 'Cancele quando quiser.', botao: 'Assinar mensal',
-      checkout: '' // link do checkout da Kiwify
+      descricao: '1º mês por R$ 5,00. Depois R$ 19/mês, cancele quando quiser.', botao: 'Assinar mensal',
+      checkout: 'https://pay.kiwify.com.br/voxab18' // link do checkout da Kiwify
     },
     {
       id: 'anual', titulo: 'Anual', preco: 149, sufixo: '/ano',
-      descricao: 'Sai por R$ 12,42/mês. Economia de 35%.', botao: 'Assinar anual',
+      descricao: '1º ano por R$ 99,98 (R$ 8,33/mês). Depois R$ 149/ano.', botao: 'Assinar anual',
       fita: 'Melhor custo-benefício', destaque: true,
-      checkout: ''
+      checkout: 'https://pay.kiwify.com.br/FFXIS4p'
     },
     {
       id: 'fundador', titulo: 'Vitalício', preco: 1788, sufixo: 'uma vez',
       descricao: 'Pague uma vez e use para sempre, com as atualizações.', botao: 'Quero ser fundador',
       fita: 'Oferta de fundador',
-      checkout: ''
+      checkout: 'https://pay.kiwify.com.br/0mJof9u'
     }
   ],
 
